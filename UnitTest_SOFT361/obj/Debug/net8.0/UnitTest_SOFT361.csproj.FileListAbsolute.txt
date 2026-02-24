@@ -1,0 +1,15 @@
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\bin\Debug\net8.0\UnitTest_SOFT361.exe
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\bin\Debug\net8.0\UnitTest_SOFT361.deps.json
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\bin\Debug\net8.0\UnitTest_SOFT361.runtimeconfig.json
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\bin\Debug\net8.0\UnitTest_SOFT361.dll
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\bin\Debug\net8.0\UnitTest_SOFT361.pdb
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.AssemblyInfoInputs.cache
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.AssemblyInfo.cs
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.csproj.CoreCompileInputs.cache
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.sourcelink.json
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.dll
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\refint\UnitTest_SOFT361.dll
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.pdb
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\UnitTest_SOFT361.genruntimeconfig.cache
+C:\Users\derpe\projects\UnitTest_SOFT361\UnitTest_SOFT361\obj\Debug\net8.0\ref\UnitTest_SOFT361.dll

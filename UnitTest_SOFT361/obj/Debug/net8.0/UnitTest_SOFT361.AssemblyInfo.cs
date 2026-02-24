@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UnitTest_SOFT361")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5724499b46c41332a8c12f3e9861094c9d6ea1f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("UnitTest_SOFT361")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UnitTest_SOFT361")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
